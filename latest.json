@@ -1,5 +1,5 @@
 {
-    "version": "1.8.20",
-    "url": "https://raw.githubusercontent.com/canthou/glaros-updates/downloads/v1.8.20/Glaros.zip",
-    "notes": "Νέα αναζήτηση στις Σημειώσεις, δίπλα στην αναζήτηση του Πελατολογίου · Το «Πίσω» κρατάει την αναζήτηση"
+    "version": "1.8.21",
+    "url": "https://raw.githubusercontent.com/canthou/glaros-updates/downloads/v1.8.21/Glaros.zip",
+    "notes": "Διόρθωση: η ενημέρωση δεν σταματάει πια με το μήνυμα «certificate has expired»"
 }
